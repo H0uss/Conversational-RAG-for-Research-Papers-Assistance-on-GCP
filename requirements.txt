@@ -1,0 +1,11 @@
+faiss-cpu==1.13.2
+google-cloud-aiplatform>=1.38
+google-cloud-storage
+fastapi==0.136.1
+grpcio-status==1.80.0
+kfp
+langchain==1.2.16
+langchain-google-vertexai==3.2.3
+pip==25.2
+PyPDF2==3.0.1
+uvicorn==0.46.0
