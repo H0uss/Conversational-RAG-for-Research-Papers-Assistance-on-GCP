@@ -47,7 +47,7 @@ def load_embeddings_from_gcs() -> tuple[np.ndarray, list[dict]]:
 
     matrix = np.array(vectors, dtype=np.float32)
 
-    print(f"✅ Loaded {len(vectors)} embeddings, shape: {matrix.shape}")
+    print(f"Loaded {len(vectors)} embeddings, shape: {matrix.shape}")
     return matrix, metadata
 
 
@@ -125,4 +125,4 @@ if __name__ == "__main__":
     index = build_faiss_index(matrix)
     save_index_locally(index, metadata)
 
-    print("\n✅ All done — FAISS index ready for querying")
+    print("\n All done — FAISS index ready for querying")

@@ -1,4 +1,3 @@
-# Run this in a Python shell or add to a test_retrieval.py file
 import os
 
 import vertexai
@@ -11,7 +10,6 @@ vertexai.init(
 )
 embed_model = TextEmbeddingModel.from_pretrained("text-embedding-004")
 
-# Load the saved index (from disk, fast)
 index, metadata = load_index_locally()
 
 # Ask a question
@@ -19,7 +17,7 @@ question = "What is BSACS-FL ?"
 
 # Embed the question
 query_emb = embed_model.get_embeddings(
-    [question] # important: different from RETRIEVAL_DOCUMENT
+    [question] 
 )[0].values
 
 # Search

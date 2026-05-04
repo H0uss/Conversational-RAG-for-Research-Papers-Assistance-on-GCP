@@ -5,11 +5,10 @@ from chunker.extract import extract_pages
 from google.cloud import storage
 
 
-# Read from environment variables
 GCS_INPUT  = os.environ.get("GCS_INPUT_BUCKET")
 GCS_OUTPUT = os.environ.get("GCS_OUTPUT_BUCKET")
-GCP_PROJECT = os.environ.get("GCP_PROJECT")      # optional
-GCP_REGION  = os.environ.get("GCP_REGION")       # optional
+GCP_PROJECT = os.environ.get("GCP_PROJECT")      
+GCP_REGION  = os.environ.get("GCP_REGION")       
 
 
 def chunk_text(

@@ -7,7 +7,6 @@ from google.cloud import aiplatform
 from kfp.v2 import compiler
 
 
-# Environment variables (with fallback to avoid crashes)
 PROJECT = os.environ.get("GCP_PROJECT")
 REGION  = os.environ.get("GCP_REGION")
 BUCKET  = os.environ.get("GCS_PIPELINE_BUCKET")
@@ -92,4 +91,4 @@ compiler.Compiler().compile(
     package_path="pipeline/ingestion_pipeline.yaml"
 )
 
-print("✅ Pipeline compiled to pipeline/ingestion_pipeline.yaml")
+print("Pipeline compiled to pipeline/ingestion_pipeline.yaml")

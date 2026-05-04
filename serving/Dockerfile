@@ -13,8 +13,7 @@ COPY vector_search/ ./vector_search/
 COPY rag/        ./rag/
 COPY serving/    ./serving/
 
-# Bake FAISS index into the image
-# (built locally in Phase 3 and committed to the repo)
+# Bake FAISS index into the image, # Change this to stored faiss in gcp for better MLOps pipeline
 COPY vector_search/faiss.index        ./vector_search/faiss.index
 COPY vector_search/faiss_metadata.pkl ./vector_search/faiss_metadata.pkl
 

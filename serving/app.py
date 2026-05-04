@@ -2,7 +2,7 @@
 import logging, json
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from rag.chain import answer          # our RAG chain from Phase 4
+from rag.chain import answer          
 from rag.conversational_chain import ConversationalRAG
 
 logging.basicConfig(level=logging.INFO)
@@ -10,8 +10,6 @@ logger = logging.getLogger("rag-server")
 
 app = FastAPI(title="Paper RAG Assistant", version="1.0")
 
-# One conversational session per server instance
-# In production use session IDs + external storage
 _conv_rag = ConversationalRAG()
 
 class QueryRequest(BaseModel):
